@@ -2,12 +2,6 @@
 
 This document explains how to pair your smartphone with the HC-05 Bluetooth module and control the rover wirelessly.
 
-## Communication Architecture
-
-![Bluetooth Communication Flow](bluetooth_rover_communication_flow.png)
-
-The diagram above shows the complete communication flow from smartphone to motors, including the Bluetooth pairing, serial protocol, and motor control stages.
-
 ## Table of Contents
 - [HC-05 Pairing Instructions](#hc-05-pairing-instructions)
 - [Recommended Smartphone Apps](#recommended-smartphone-apps)

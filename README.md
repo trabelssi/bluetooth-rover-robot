@@ -40,12 +40,6 @@ The rover uses a three-tier control architecture:
 4. **L298N Motor Driver** → Amplifies Arduino signals and drives two DC motors with PWM speed control
 5. **DC Motors** → Rotate wheels based on direction and speed commands
 
-### Communication Flow Diagram
-
-![Bluetooth Communication Flow](docs/bluetooth_rover_communication_flow.png)
-
-The diagram above illustrates the complete data flow from smartphone command through Bluetooth communication to motor control.
-
 **Control Flow:**
 ```
 Smartphone → Bluetooth → HC-05 → Serial (D0/D1) → Arduino → Digital Pins → L298N → Motors
